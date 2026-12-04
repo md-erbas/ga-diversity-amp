@@ -1,0 +1,5 @@
+Algorithm,AMP_Positive,Low_Hemolysis,Non_Toxic,All_Three
+GA-Elitist,100,15,42,3
+GA-RTR,100,29,45,11
+MAP-Elites (k=1),100,28,55,14
+GA-Diversity,99,17,50,8

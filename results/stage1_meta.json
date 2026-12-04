@@ -1,0 +1,34 @@
+{
+  "stage": 1,
+  "cfg": {
+    "POP_SIZE": 100,
+    "GENERATIONS": 50,
+    "SEQ_LENGTH": 20,
+    "TOURNAMENT_K": 3,
+    "CROSS_RATE": 0.85,
+    "MUT_RATE": 0.05,
+    "DIVERSITY_TAU": 0.8
+  },
+  "thresholds": [
+    0.9,
+    0.95,
+    0.99
+  ],
+  "repro_ok": {
+    "GA-Elitist": true,
+    "GA-Diversity": true
+  },
+  "feature_check": true,
+  "pilot_seeds": [
+    100,
+    101,
+    102,
+    103,
+    104,
+    105,
+    106,
+    107,
+    108,
+    109
+  ]
+}

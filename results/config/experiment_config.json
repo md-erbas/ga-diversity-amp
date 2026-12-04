@@ -1,0 +1,21 @@
+{
+  "algorithm": "GA-Diversity",
+  "lambda": 0.2,
+  "seeds": [
+    100,
+    199
+  ],
+  "POP_SIZE": 100,
+  "GENERATIONS": 50,
+  "SEQ_LENGTH": 20,
+  "TOURNAMENT_K": 3,
+  "CROSS_RATE": 0.85,
+  "MUT_RATE": 0.05,
+  "DIVERSITY_TAU": 0.8,
+  "bonus": "f' = f + lambda / (1 + n_cell); n_cell = survivors already selected in the same grid cell; bonus applied in all 100 grid cells; used only in survivor ranking (parent selection uses raw f)",
+  "grid_n": 10,
+  "reference_n": 220,
+  "xgboost_version": "3.4.1",
+  "modlamp_version": "4.3.3",
+  "python_version": "3.13.18"
+}
