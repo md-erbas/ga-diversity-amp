@@ -1,6 +1,6 @@
 # GA-Diversity for antimicrobial peptide discovery
 
-Code, models and result tables for the paper *Coverage-aware survivor selection for genetic-algorithm discovery of diverse antimicrobial peptide candidates*.
+Code, models and result tables for the paper *Coverage-aware survivor selection for genetic-algorithm search of diverse antimicrobial peptide candidates*.
 
 GA-Diversity replaces the survivor-selection step of a genetic algorithm (GA) with a coverage-aware greedy selection. A bonus for sparsely occupied cells of a physicochemical grid is added to the fitness, near-duplicate sequences are removed, and plain fitness is used as a fallback when too few candidates remain. The study compares it with an elitist GA (GA-Elitist), restricted tournament replacement (GA-RTR) and MAP-Elites under a matched budget of 5,100 evaluations per run.
 
